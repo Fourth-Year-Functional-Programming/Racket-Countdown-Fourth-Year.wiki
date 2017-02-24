@@ -17,5 +17,8 @@ The 6 numbers are selected from a set of numbers
 
 * { 1 , 1 , 2 , 2 , 3 , 3 , 4 , 4 , 5 , 5 , 6 , 6 , 7 , 7 , 8 , 8 , 9 , 9 , 10 , 10, 25 , 50 , 75 , 100 }
 
-The target number can be between 101 - 999
+The target number can be between 101 
+
+Fractions and negative numbers are not allowed
+
 
