@@ -5,5 +5,5 @@
 [2]. https://racket-lang.org/
 
 **Research Page** <br />
-[1].https://en.wikipedia.org/wiki/Reverse_Polish_notation <br />
-[2].http://www-stone.ch.cam.ac.uk/documentation/rrf/rpn.html
+[1]. https://en.wikipedia.org/wiki/Reverse_Polish_notation <br />
+[2]. http://www-stone.ch.cam.ac.uk/documentation/rrf/rpn.html
