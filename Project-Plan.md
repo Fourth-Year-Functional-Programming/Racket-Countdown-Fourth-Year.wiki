@@ -1,1 +1,19 @@
-Details here
+### Plans change
+
+If there's one guaranteed thing in development it's that even the best plans often change. The original plan was to create a version of the game that only used two numbers instead of the six. A racket file was created for the two number version of the game and attempts to create an algorithm to solve the problem were made. This was also seen as a way to practice writing racket. At first, this seemed like a perfectly logical way to start the project but hurdles were met and were not cleared. Listed below are some of the challenges encountered which led to a rethink in how to tackle the project.
+
+#### Racket 
+
+Racket is a very difficult language and was quite painful to learn and write. Java was the language used to teach me how to programme and throughout my time in college I was taught and learned other languages. These languages included _C_, _C#_, _Javascript_ and _Go_. However, none of these were functional languages and after years of learning to program in those languages, the transition to Racket felt very unnatural. This combined with the lack of good resources out there made learning the language very difficult. There is official documentation but was not a good learning source. Throwing up some examples of hard to read documentation with no real explanation hardly fills you with confidence. Other issues with racket is how compact and hard to read it is, it takes multiple times of reading it over before you even start to realise what's going on. The code is all embedded in itself and all those brackets makes it horrible to look at and debug. This then causes issues with figuring out what the errors are. 
+
+#### Too much at once
+
+As mentioned above, the plan was to create the countdown game with only two numbers. However, this in itself turned out to be a much bigger challenge than anticipated. I found for a project of this type, one that is very maths heavy, needed to be broken down into much smaller pieces. The project lost direction when there were files full of code that didn't work and had comments explaining what the code was doing. This made the file messy and was not conducive to figuring out how the solve the actual problem. I decided that if I was to continue development in this manner then there was no chance of this project being any kind of success. 
+
+#### Not enough research
+
+Warnings had be made about the research that would be needed to complete this project. The maths element did make it quite different to the other projects received. Even though I felt like I put enough effort into the research side of things when it came to figuring out some of the solutions I ended up going in circles or losing focus on what I was trying to achieve in that moment. 
+
+#### A new plan 
+
+Taking all the above reasons into account, I made the decision to change my strategy into how I attempted the project. The difficulty with racket was just something I'd have to live with and I hoped that during the project I would start to feel more comfortable with it. However, I could write smaller bits of code test those small bits before trying to incorporate them into other pieces of code. This would go nicely with my strategy of trying to get small elements of a program working instead of a whole program, like I tried before. The last change I would make was to do more research on the project and this time only research small chunks of it at a time. Trying to research the whole project in one go was overwhelming and quite simply was failing. These changes to my development were incorporated late into the project but I feel like it was the correct decision.
