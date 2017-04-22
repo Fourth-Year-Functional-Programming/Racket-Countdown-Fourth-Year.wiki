@@ -45,7 +45,7 @@ The RacketUnit API is needed and within it you need to use the __check__ procedu
 
 ## Checking Your Tests
 
-To get feedback on how your tests did you can go to the status page. When you set up an account with Travis you'll get access to a page which will tell if the test passed or failed in each of the different versions of Racket. The link to the status page is here https://travis-ci.org/getting_started. Travis will also email you the results of the tests with an example shown below.
+To get feedback on how your tests did you can go to the status page. When you set up an account with Travis you'll get access to a page which will tell if the test passed or failed in each of the different versions of Racket. The link to the status page is here https://travis-ci.org/getting_started. Travis will also email you the results of the tests, below is example email.
 
 <div align="center"><img src ="https://github.com/Fourth-Year-Functional-Programming/Racket-Countdown-Fourth-Year/blob/development/ExternalImages/TravisReport.png"/></div>
 
