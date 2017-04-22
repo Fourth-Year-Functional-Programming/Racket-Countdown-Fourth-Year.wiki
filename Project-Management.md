@@ -14,13 +14,15 @@ The user interface with Zube is also much better than what you get with GitHubs 
 
 ## Management 
 
-For this project I used issues and the Kanban board to plan out what needed to be done. When it was decided what needed to be added to the project an issue was created. Often there were many issues at any one time and these were treated as a TODO list. It added much-needed focus to the project and stopped me going off on a tangent when developing. The use of the Kanban board added to this as you can categorise where your issues are while working on them E.G Ready, In Progress, Finished. Below is a screenshot of the Zube UI and my Kanban board.
+For this project, I used issues and the Kanban board to plan out what needed to be done. When it was decided what needed to be added to the project an issue was created. Often there were many issues at any one time and these were treated as a TODO list. It added much-needed focus to the project and stopped me going off on a tangent when developing. The use of the Kanban board added to this as you can categorise where your issues are while working on them E.G Ready, In Progress, Finished. Below is a screenshot of the Zube UI and my Kanban board.
 
 <div align="center"><img src ="https://github.com/Fourth-Year-Functional-Programming/Racket-Countdown-Fourth-Year/blob/development/ExternalImages/ZubeUI.png"/></div>
 
 ## Repository Management
 
 As I have two repositories related to the project I decided to create an __Organisation__, that way they are connected under the same name. One repository is the __Test__ repo and the other is the __Countdown Project__ repo. By going to the Organisation you can see both repositories and this is much easier than going to the profile page to find two separate repositories.
+
+<div align="center"><img src ="https://github.com/Fourth-Year-Functional-Programming/Racket-Countdown-Fourth-Year/blob/development/ExternalImages/RepoManagement.png"/></div>
 
 ## Branch Management
 
@@ -33,13 +35,16 @@ The naming of the branches use the following format
 * Initials - These are the initials of the person who created the branch
 * Description - This is information about what the branch is for
 * Date - This is the date the branch was created. The date also has a special format which is           
-          **Year**-**Month**-**Day**. This order is choosen as the number which changes least goes first 
+          **Year**-**Month**-**Day**. This order is chosen as the number which changes least goes first 
           and the number which changes most goes last.
 
-GitHub branch naming for better repository management
+Below is an example of what the branching looks like. The feature branches are branched from Development branch and use the naming format explained above. I feel this leads to better repository management overall and can aid development.
 
 ```
 Master---->Test---->Development
                          |
                          |----> cm-permutations-17.04.18
 ```
+Example of clean and tidy branch names
+
+<div align="center"><img src ="https://github.com/Fourth-Year-Functional-Programming/Racket-Countdown-Fourth-Year/blob/development/ExternalImages/BranchNames.png"/></div>
