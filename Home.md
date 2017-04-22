@@ -1,4 +1,4 @@
-<div align="center"><img src ="https://github.com/chris2020/C-Sharp-UWP-Fourth-Year/blob/master/Readme_Images/communicating.png"/></div>
+<div align="center"><img src ="https://github.com/Fourth-Year-Functional-Programming/Racket-Countdown-Fourth-Year/blob/development/ExternalImages/Countdown.jpg"/></div>
 
 # Countdown 
 
