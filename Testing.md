@@ -28,7 +28,8 @@ The code that you push to master is tested against many different versions of ra
 
 Travis can't just test any code though, it needs to be told what it's testing. 
 
-```(define (plus1 x)
+```
+   (define (plus1 x)
      (add1 x))
 
    (define (minus1 x)
