@@ -1,4 +1,4 @@
-<div align="center"><img src ="https://github.com/Fourth-Year-Functional-Programming/Racket-Countdown-Fourth-Year/blob/development/ExternalImages/Countdown.jpg"/></div>
+<div align="center"><img src ="https://github.com/Fourth-Year-Functional-Programming/Racket-Countdown-Fourth-Year/blob/development/ExternalImages/Countdown.jpg" width="900" height="400"/></div>
 
 # Countdown 
 
