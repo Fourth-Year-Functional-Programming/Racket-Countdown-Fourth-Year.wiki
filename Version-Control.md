@@ -1,4 +1,4 @@
-<div align="center"><img src ="https://github.com/Fourth-Year-Functional-Programming/Racket-Countdown-Fourth-Year/blob/development/ExternalImages/FeatureBranching.svg"/></div>
+<div align="center"><img src ="https://github.com/Fourth-Year-Functional-Programming/Racket-Countdown-Fourth-Year/blob/development/ExternalImages/GitCommit.png"/></div>
 
 
 
