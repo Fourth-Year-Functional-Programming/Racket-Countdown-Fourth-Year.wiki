@@ -16,9 +16,25 @@ The user interface with Zube is also much better than what you get with GitHubs 
 
 For this project I used issues and the Kanban board to plan out what needed to be done. When it was decided what needed to be added to the project an issue was created. Often there were many issues at any one time and these were treated as a TODO list. It added much-needed focus to the project and stopped me going off on a tangent when developing. The use of the Kanban board added to this as you can categorise where your issues are while working on them E.G Ready, In Progress, Finished. Below is a screenshot of the Zube UI and my Kanban board.
 
-<div align="center"><img src ="https://github.com/Fourth-Year-Functional-Programming/Racket-Countdown-Fourth-Year/blob/development/ExternalImages/ProjectManagement.png"/></div>
+<div align="center"><img src ="https://github.com/Fourth-Year-Functional-Programming/Racket-Countdown-Fourth-Year/blob/development/ExternalImages/ZubeUI.png"/></div>
 
+## Repository Management
 
+As I have two repositories related to the project I decided to create an __Organisation__, that way they are connected under the same name. One repository is the __Test__ repo and the other is the __Countdown Project__ repo. By going to the Organisation you can see both repositories and this is much easier than going to the profile page to find two separate repositories.
+
+## Branch Management
+
+As I was using the Feature Branching workflow it was inevitable that my repository would end up having a __lot of branches__. To deal with these I created a naming strategy for branches to make them easy to find and easy to know what their purpose was. 
+
+The naming of the branches use the following format
+
+**Initials**-**Description**-**Date**
+
+* Initials - These are the initials of the person who created the branch
+* Description - This is information about what the branch is for
+* Date - This is the date the branch was created. The date also has a special format which is           
+          **Year**-**Month**-**Day**. This order is choosen as the number which changes least goes first 
+          and the number which changes most goes last.
 
 GitHub branch naming for better repository management
 
