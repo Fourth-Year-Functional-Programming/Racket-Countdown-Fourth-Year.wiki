@@ -1,4 +1,4 @@
-### Plans change
+## Plans change
 
 Late into the development of the project I realised I was digging myself into a deeper hole with no way back, with this realisation I decided I needed to reflect on what I was doing and on how I could change it. The original plan was to create a version of the game that only used two numbers instead of the six. A racket file was created for the two number version of the game and attempts to create an algorithm to solve the problem were made. This was also seen as a way to practice writing racket. At first, this seemed like a perfectly logical way to start the project but hurdles were met and were not cleared. Listed below are some of the challenges encountered which led to a rethink in how to tackle the project.
 
@@ -16,7 +16,7 @@ Warnings had be made about the research that would be needed to complete this pr
 
 #### A new plan 
 
-Taking all the above reasons into account, I made the decision to change my strategy into how I attempted the project. The difficulty with racket was just something I'd have to live with and I hoped that during the project I would start to feel more comfortable with it. However, I could write smaller bits of code test those small bits before trying to incorporate them into other pieces of code. This would go nicely with my strategy of trying to get small elements of a program working instead of a whole program like I tried before. The last change I would make was to do more research on the project and this time only research small chunks of it at a time. Trying to research the whole project in one go was overwhelming and quite simply was failing. These changes to my development were incorporated late into the project but I feel like it was the correct decision.
+Taking all the above reasons into account, I made the decision to change my strategy into how I attempted the project. The difficulty with racket was just something I'd have to live with and I hoped that during the project I would start to feel more comfortable with it. However, I could write smaller bits of code and test those small bits before trying to incorporate them into other pieces of code. This would go nicely with my strategy of trying to get small elements of a program working instead of a whole program like I tried before. The last change I would make was to do more research on the project and this time only research small chunks of it at a time. Trying to research the whole project in one go was overwhelming and quite simply was failing. These changes to my development were incorporated late into the project but I feel like it was the correct decision.
 
 ## Final Outcome
 
