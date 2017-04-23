@@ -1,3 +1,5 @@
+<div align="center"><img src ="https://github.com/Fourth-Year-Functional-Programming/Racket-Countdown-Fourth-Year/blob/development/ExternalImages/byTheNumbers.jpg" width="700" height="250"/></div>
+
 ## Introduction 
 
 This page will look at the number of permutations and combinations that can occur when creating a computer program to play the countdown number round. 
