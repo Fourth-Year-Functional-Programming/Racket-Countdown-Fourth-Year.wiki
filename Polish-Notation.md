@@ -27,7 +27,7 @@ Reverse Polish Notation stores calculations __postfix__  compared to a more trad
 <div align="center"><img src ="https://github.com/Fourth-Year-Functional-Programming/Racket-Countdown-Fourth-Year/blob/development/ExternalImages/ReversePolishNotation.png"/></div>
 
 <br>
-As you can see in the image above the first 3 numbers 3, 10 and 5 are __put__ into the stack. The fourth item that's encountered is the + operator, this then tells the top 2 numbers to come off the stack and be evaluated by this operator. The answer here is 15 and this number is put back on top of the stack. The process is repeated until there is only one number left which in this case is 45.
+As you can see in the image above the first 3 numbers 3, 10 and 5 are **put** into the stack. The fourth item that's encountered is the + operator, this then tells the top 2 numbers to come off the stack and be evaluated by this operator. The answer here is 15 and this number is put back on top of the stack. The process is repeated until there is only one number left which in this case is 45.
 
 ## Why Use Reverse Polish Notation
 
